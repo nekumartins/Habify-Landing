@@ -143,6 +143,12 @@
   animation-delay: 0.5s;
 }
 
+/* Feature images should animate with their parent cards */
+.feature__image {
+  opacity: 1;
+  transform: none;
+}
+
 /* Screenshot grid staggered animation */
 .screenshot-item {
   opacity: 0;
