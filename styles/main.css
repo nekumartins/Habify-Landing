@@ -1,0 +1,118 @@
+/* styles/main.css - Base styles and layout */
+
+@font-face {
+  font-family: "Google Sans";
+  src: url("../GoogleSans-Regular.ttf") format("truetype");
+}
+
+/* CSS Variables for consistency */
+:root {
+  --primary-green: #00c853;
+  --secondary-green: #00e676;
+  --text-white: #ffffff;
+  --text-gray: #bbb;
+  --text-light-gray: #aaa;
+  --text-dark-gray: #888;
+  --background-black: #000000;
+  --background-blur: rgba(0, 0, 0, 0.7);
+  --shadow: rgba(0, 0, 0, 0.5);
+
+  --font-family: "Google Sans", sans-serif;
+  --border-radius: 10px;
+  --border-radius-large: 12px;
+  --transition-fast: 0.3s;
+
+  --max-content-width: 1000px;
+  --section-spacing: 100px;
+}
+
+/* Reset and Base */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: var(--font-family);
+  scroll-behavior: smooth;
+  color: var(--text-white);
+}
+
+body {
+  background: var(--background-black);
+  overflow-x: hidden;
+  line-height: 1.6;
+}
+
+/* Canvas Background */
+#starfield {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: -1;
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+p {
+  line-height: 1.6;
+}
+
+/* Utility Classes */
+.section-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.2em;
+  color: var(--secondary-green);
+}
+
+.section-description {
+  text-align: center;
+  color: var(--text-light-gray);
+  margin-bottom: 40px;
+  font-size: 1.1em;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Base Section Styling */
+section {
+  max-width: var(--max-content-width);
+  margin: var(--section-spacing) auto;
+  padding: 0 20px;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  :root {
+    --section-spacing: 60px;
+  }
+
+  .section-title {
+    font-size: 1.8em;
+  }
+
+  section {
+    padding: 0 15px;
+  }
+}
+
+@media (max-width: 480px) {
+  .section-title {
+    font-size: 1.5em;
+  }
+
+  .section-description {
+    font-size: 1em;
+  }
+}
