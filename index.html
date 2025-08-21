@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Habify - Build Better Habits Together</title>
+    <link rel="stylesheet" href="styles/main.css" />
+    <link rel="stylesheet" href="styles/components.css" />
+    <link rel="stylesheet" href="styles/animations.css" />
+  </head>
+  <body>
+    <canvas id="starfield"></canvas>
+
+    <!-- Navigation Component -->
+    <nav class="navbar">
+      <a href="#home">Home</a>
+      <a href="#why">Why Habify?</a>
+      <a href="#features">Features</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#download">Download</a>
+    </nav>
+
+    <!-- Hero Section Component -->
+    <header id="home" class="hero">
+      <img src="images/habify-icon.png" alt="Habify Logo" class="hero__logo" />
+      <h1 class="hero__title">Habify</h1>
+      <p class="hero__description">
+        Turn small actions into lasting change. Habify helps students build
+        healthy habits, track progress, and stay motivated — together.
+      </p>
+      <a href="#download" class="download-btn">Get Started</a>
+    </header>
+
+    <!-- Why Section Component -->
+    <section id="why" class="why-section">
+      <h2 class="section-title">Why Habify?</h2>
+      <p class="section-description">
+        Most apps track habits. Habify makes them stick. By blending
+        accountability, progress tracking, and a supportive community, you're
+        never building habits alone.
+      </p>
+      <ul class="benefits-list">
+        <li class="benefit-item">
+          ✔ Stay motivated with friends cheering you on
+        </li>
+        <li class="benefit-item">✔ Turn streaks into achievements & rewards</li>
+        <li class="benefit-item">✔ Track progress with beautiful visuals</li>
+        <li class="benefit-item">✔ Build consistency through fun challenges</li>
+      </ul>
+    </section>
+
+    <!-- Features Section Component -->
+    <section id="features" class="features-section">
+      <h2 class="section-title">App Features</h2>
+
+      <div class="feature-card">
+        <h3 class="feature__title">Onboarding & Sign Up</h3>
+        <p class="feature__description">
+          Start your journey in seconds with a smooth onboarding process
+          designed for students.
+        </p>
+        <img
+          src="images/screenshots/signup.png"
+          alt="Sign Up"
+          class="feature__image"
+        />
+      </div>
+
+      <div class="feature-card">
+        <h3 class="feature__title">Track Your Progress</h3>
+        <p class="feature__description">
+          Visualize your streaks and growth over time, and never lose sight of
+          your goals.
+        </p>
+        <img
+          src="/images/screenshots/home.png"
+          alt="Progress"
+          class="feature__image"
+        />
+      </div>
+
+      <div class="feature-card">
+        <h3 class="feature__title">Stay Connected with Friends</h3>
+        <p class="feature__description">
+          Form accountability groups to motivate each other, share wins, and
+          celebrate progress.
+        </p>
+        <img
+          src="/images/screenshots/friends.png"
+          alt="Friends"
+          class="feature__image"
+        />
+      </div>
+
+      <div class="feature-card">
+        <h3 class="feature__title">Add New Habits Easily</h3>
+        <p class="feature__description">
+          Create and customize new habits with a single tap — tailored to your
+          lifestyle.
+        </p>
+        <img
+          src="/images/screenshots/addhabit.png"
+          alt="Add Habit"
+          class="feature__image"
+        />
+      </div>
+
+      <div class="feature-card">
+        <h3 class="feature__title">Achievements & Rewards</h3>
+        <p class="feature__description">
+          Stay inspired by unlocking milestones and achievements as your habits
+          grow stronger.
+        </p>
+        <img
+          src="/images/screenshots/profile.png"
+          alt="Achievements"
+          class="feature__image"
+        />
+      </div>
+    </section>
+
+    <!-- Screenshots Gallery Component -->
+    <section id="screenshots" class="screenshots-section">
+      <h2 class="section-title">More Screenshots</h2>
+      <div class="screenshots-grid">
+        <img
+          src="/images/screenshots/welcome.png"
+          alt="App Screenshot"
+          class="screenshot-item"
+        />
+        <img
+          src="/images/screenshots/settings.png"
+          alt="App Screenshot"
+          class="screenshot-item"
+        />
+        <img
+          src="/images/screenshots/addfriend.png"
+          alt="App Screenshot"
+          class="screenshot-item"
+        />
+        <img
+          src="/images/screenshots/logout.png"
+          alt="App Screenshot"
+          class="screenshot-item"
+        />
+      </div>
+    </section>
+
+    <!-- Download Section Component -->
+    <section id="download" class="download-section">
+      <h2 class="section-title">Download Habify</h2>
+      <p class="section-description">
+        Ready to start building better habits with friends? Get the app and take
+        the first step toward a better you.
+      </p>
+      <div class="download-container">
+        <a href="Habify.apk" class="download-btn">Download APK</a>
+      </div>
+    </section>
+
+    <!-- Footer Component -->
+    <footer class="footer">
+      <p>&copy; 2025 Habify. All Rights Reserved.</p>
+    </footer>
+
+    <script src="js/starfield.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
